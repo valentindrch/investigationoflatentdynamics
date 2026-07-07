@@ -2,6 +2,11 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-2309.01230-b31b1b.svg)](https://arxiv.org/abs/2309.01230) [![Gitter](https://img.shields.io/badge/chat-on%20gitter-brightgreen)](https://app.gitter.im/#/room/#lfads:gitter.im)
 
+> Project-specific generative-dynamics analyses and current results are
+> documented in [`docs/PROJECT_STATUS.md`](docs/PROJECT_STATUS.md). Reproduction
+> commands are listed in
+> [`lfads_torch/post_run/README.md`](lfads_torch/post_run/README.md).
+
 **If you use lfads-torch in published work, please cite our preprint:**
 >Sedler AR, Pandarinath C. lfads-torch: A modular and extensible implementation of latent factor analysis via dynamical systems. arXiv preprint arXiv:2309.01230. 2023 Sep 3.
 

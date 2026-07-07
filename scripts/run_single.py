@@ -10,7 +10,10 @@ PROJECT_STR = "lfads-torch-example"
 DATASET_STR = "nlb_mc_maze"
 RUN_TAG = datetime.now().strftime("%y%m%d") + "_exampleSingle"
 RUN_DIR = Path("runs") / PROJECT_STR / DATASET_STR / RUN_TAG
-OVERWRITE = True
+OVERWRITE = {
+    "datamodule": "nlb_mc_maze",
+    "model": "nlb_mc_maze",
+}
 # ------------------------------
 
 # Overwrite the directory if necessary

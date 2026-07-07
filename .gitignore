@@ -133,3 +133,12 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Local data and generated LFADS artifacts
+datasets/
+lfads_output/
+runs/
+*.h5
+*.ckpt
+posterior_trajectory_samples/
+residual_arrays.npz

@@ -2,6 +2,7 @@ import logging
 import shutil
 from glob import glob
 from pathlib import Path
+import os
 
 import h5py
 import torch
@@ -62,18 +63,59 @@ def run_posterior_sampling(model, datamodule, filename, num_samples=50):
         # Give each session a unique file path
         session = data_paths[s].split("/")[-1].split(".")[0]
         sess_fname = f"{filename.stem}_{session}{filename.suffix}"
+
+        
+        # --- ensure output directory exists ---
+        output_dir = "lfads_output"
+        os.makedirs(output_dir, exist_ok=True)
+
+        # --- construct safe filename ---
+        base_name = os.path.basename(data_paths[s])
+        sess_fname = os.path.join(output_dir, base_name)
+
+        # Optional: ensure .h5 extension
+        if not sess_fname.endswith(".h5"):
+            sess_fname += ".h5"
+
+        # --- handle reshuffling or copying ---
         if dhps.reshuffle_tv_seed is not None:
-            # If the data was shuffled, shuffle it when copying
-            with h5py.File(data_paths[s]) as h5file:
+            # Safe read
+            with h5py.File(data_paths[s], "r") as h5file:
                 data_dict = {k: v[()] for k, v in h5file.items()}
+
+            # Reshuffle
             data_dict = reshuffle_train_valid(
-                data_dict, dhps.reshuffle_tv_seed, dhps.reshuffle_tv_ratio
+                data_dict,
+                dhps.reshuffle_tv_seed,
+                dhps.reshuffle_tv_ratio
             )
+
+            # Safe write (overwrite if exists)
             with h5py.File(sess_fname, "w") as h5file:
                 for k, v in data_dict.items():
                     h5file.create_dataset(k, data=v)
+
         else:
+            # Safe copy (overwrite if exists)
+            if os.path.exists(sess_fname):
+                os.remove(sess_fname)
+
             shutil.copyfile(data_paths[s], sess_fname)
+
+        # if dhps.reshuffle_tv_seed is not None:
+        #     # If the data was shuffled, shuffle it when copying
+        #     with h5py.File(data_paths[s]) as h5file:
+        #         data_dict = {k: v[()] for k, v in h5file.items()}
+        #     data_dict = reshuffle_train_valid(
+        #         data_dict, dhps.reshuffle_tv_seed, dhps.reshuffle_tv_ratio
+        #     )
+        #     with h5py.File(sess_fname, "w") as h5file:
+        #         for k, v in data_dict.items():
+        #             h5file.create_dataset(k, data=v)
+        # else:
+        #     shutil.copyfile(data_paths[s], sess_fname)
+
+        
         for split in dataloaders.keys():
             # Compute average model outputs for each session and then recombine batches
             logger.info(f"Running posterior sampling on Session {s} {split} data.")

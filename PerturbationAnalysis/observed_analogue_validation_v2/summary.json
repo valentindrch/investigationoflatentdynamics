@@ -1,0 +1,115 @@
+{
+  "definition": "For each validation trial, same-condition training trials with similar pre-intervention LFADS factor state define local real-data variation. The test asks whether a generator-state perturbation aligns more with the intended local behavioral-neural direction than with the opposite direction.",
+  "intervention_bin": 15,
+  "pre_intervention_match_window_bins": [
+    5,
+    15
+  ],
+  "post_intervention_evaluation_window_bins": [
+    15,
+    25
+  ],
+  "dose_sd": 0.5,
+  "local_same_condition_neighbors": 12,
+  "target_trials_per_local_direction": 4,
+  "n_shuffle_nulls": 1000,
+  "neural_representation": "whitened train-factor PCA, 20 components across the post window",
+  "target_direction_gradient_norm_retained": [
+    0.5981506705284119,
+    0.5054700970649719
+  ],
+  "results": [
+    {
+      "target_dimension": 0,
+      "target_name": "behavior_dim_0",
+      "sign": -1,
+      "mean_intended_alignment": 0.08423703908920288,
+      "mean_opposite_alignment": -0.06380030512809753,
+      "mean_alignment_margin": 0.14803734421730042,
+      "alignment_margin_bootstrap_95": [
+        0.11605834886431694,
+        0.18023017458617688
+      ],
+      "fraction_trials_intended_alignment_larger": 0.6306620209059234,
+      "alignment_margin_shuffle_p": 0.000999000999000999,
+      "alignment_margin_sign_flip_p": 0.0001999600079984003,
+      "median_effect_to_natural_direction_norm_ratio": 0.6986881494522095,
+      "mean_intended_behavior_delta_in_local_pool": 58.34533146615643,
+      "mean_opposite_behavior_delta_in_local_pool": -58.889344143535205,
+      "baseline_local_density_percentile_mean": 40.220794677734375,
+      "perturbed_local_density_percentile_mean": 52.295406341552734,
+      "fraction_perturbed_within_95pct_local_density": 0.9703832752613241,
+      "fraction_baseline_within_95pct_local_density": 0.9843205574912892,
+      "mean_nearest_condition_distance_change": 0.030108846724033356
+    },
+    {
+      "target_dimension": 0,
+      "target_name": "behavior_dim_0",
+      "sign": 1,
+      "mean_intended_alignment": 0.07919850200414658,
+      "mean_opposite_alignment": -0.09819739311933517,
+      "mean_alignment_margin": 0.17739589512348175,
+      "alignment_margin_bootstrap_95": [
+        0.1452131301164627,
+        0.21134103611111632
+      ],
+      "fraction_trials_intended_alignment_larger": 0.6480836236933798,
+      "alignment_margin_shuffle_p": 0.000999000999000999,
+      "alignment_margin_sign_flip_p": 0.0001999600079984003,
+      "median_effect_to_natural_direction_norm_ratio": 0.6868079900741577,
+      "mean_intended_behavior_delta_in_local_pool": 58.889344143535205,
+      "mean_opposite_behavior_delta_in_local_pool": -58.34533146615643,
+      "baseline_local_density_percentile_mean": 40.220794677734375,
+      "perturbed_local_density_percentile_mean": 50.84600830078125,
+      "fraction_perturbed_within_95pct_local_density": 0.9790940766550522,
+      "fraction_baseline_within_95pct_local_density": 0.9843205574912892,
+      "mean_nearest_condition_distance_change": 0.025552084669470787
+    },
+    {
+      "target_dimension": 1,
+      "target_name": "behavior_dim_1",
+      "sign": -1,
+      "mean_intended_alignment": 0.13646270334720612,
+      "mean_opposite_alignment": -0.12420505285263062,
+      "mean_alignment_margin": 0.26066774129867554,
+      "alignment_margin_bootstrap_95": [
+        0.22928871102631093,
+        0.2917067177593708
+      ],
+      "fraction_trials_intended_alignment_larger": 0.7473867595818815,
+      "alignment_margin_shuffle_p": 0.000999000999000999,
+      "alignment_margin_sign_flip_p": 0.0001999600079984003,
+      "median_effect_to_natural_direction_norm_ratio": 0.7057805061340332,
+      "mean_intended_behavior_delta_in_local_pool": 71.25917659902406,
+      "mean_opposite_behavior_delta_in_local_pool": -74.54650723228056,
+      "baseline_local_density_percentile_mean": 40.220794677734375,
+      "perturbed_local_density_percentile_mean": 52.63478088378906,
+      "fraction_perturbed_within_95pct_local_density": 0.9738675958188153,
+      "fraction_baseline_within_95pct_local_density": 0.9843205574912892,
+      "mean_nearest_condition_distance_change": 0.03195492923259735
+    },
+    {
+      "target_dimension": 1,
+      "target_name": "behavior_dim_1",
+      "sign": 1,
+      "mean_intended_alignment": 0.1267995536327362,
+      "mean_opposite_alignment": -0.13581125438213348,
+      "mean_alignment_margin": 0.2626107931137085,
+      "alignment_margin_bootstrap_95": [
+        0.22978244461119174,
+        0.2954523265361786
+      ],
+      "fraction_trials_intended_alignment_larger": 0.7421602787456446,
+      "alignment_margin_shuffle_p": 0.000999000999000999,
+      "alignment_margin_sign_flip_p": 0.0001999600079984003,
+      "median_effect_to_natural_direction_norm_ratio": 0.6931377649307251,
+      "mean_intended_behavior_delta_in_local_pool": 74.54650723228056,
+      "mean_opposite_behavior_delta_in_local_pool": -71.25917659902406,
+      "baseline_local_density_percentile_mean": 40.220794677734375,
+      "perturbed_local_density_percentile_mean": 50.86247634887695,
+      "fraction_perturbed_within_95pct_local_density": 0.9721254355400697,
+      "fraction_baseline_within_95pct_local_density": 0.9843205574912892,
+      "mean_nearest_condition_distance_change": 0.026686640456318855
+    }
+  ]
+}

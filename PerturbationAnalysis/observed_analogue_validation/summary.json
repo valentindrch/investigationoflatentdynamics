@@ -1,0 +1,118 @@
+{
+  "definition": "Real training trials are selected using observed behavior only. Neural validation then asks whether perturbed validation factors move closer to those behavior-selected real neural trajectories.",
+  "intervention_bin": 15,
+  "behavior_match_window_bins": [
+    5,
+    25
+  ],
+  "post_intervention_evaluation_window_bins": [
+    15,
+    25
+  ],
+  "dose_sd": 0.5,
+  "k_real_analogues": 5,
+  "n_random_analogue_nulls": 100,
+  "neural_representation": "whitened train-factor PCA, 20 components",
+  "target_direction_gradient_norm_retained": [
+    0.5981506705284119,
+    0.5054700970649719
+  ],
+  "results": [
+    {
+      "target_dimension": 0,
+      "target_name": "behavior_dim_0",
+      "sign": -1,
+      "mean_neural_distance_improvement": -0.01608450897037983,
+      "median_neural_distance_improvement": -0.017399102449417114,
+      "fraction_trials_neural_distance_improved": 0.2421602787456446,
+      "mean_neural_direction_alignment": 0.053353942930698395,
+      "median_neural_direction_alignment": 0.042370446026325226,
+      "mean_behavior_distance_to_real_analogues": 0.1775798201560974,
+      "fraction_target_analogue_condition_differs": 0.7177700348432056,
+      "random_analogue_improvement_mean": 0.01966256834566593,
+      "random_analogue_improvement_95": [
+        0.018751013604924083,
+        0.020621448848396538
+      ],
+      "improvement_random_null_empirical_p": 1.0,
+      "random_analogue_alignment_mean": 0.21753692626953125,
+      "random_analogue_alignment_95": [
+        0.21064564473927022,
+        0.2238949380815029
+      ],
+      "alignment_random_null_empirical_p": 1.0
+    },
+    {
+      "target_dimension": 0,
+      "target_name": "behavior_dim_0",
+      "sign": 1,
+      "mean_neural_distance_improvement": -0.012830392457544804,
+      "median_neural_distance_improvement": -0.013124890625476837,
+      "fraction_trials_neural_distance_improved": 0.313588850174216,
+      "mean_neural_direction_alignment": 0.06982501596212387,
+      "median_neural_direction_alignment": 0.06910304725170135,
+      "mean_behavior_distance_to_real_analogues": 0.18089595437049866,
+      "fraction_target_analogue_condition_differs": 0.7212543554006968,
+      "random_analogue_improvement_mean": 0.015744425356388092,
+      "random_analogue_improvement_95": [
+        0.014751345803961157,
+        0.016505537275224923
+      ],
+      "improvement_random_null_empirical_p": 1.0,
+      "random_analogue_alignment_mean": 0.1927063763141632,
+      "random_analogue_alignment_95": [
+        0.18493397906422615,
+        0.19838176853954792
+      ],
+      "alignment_random_null_empirical_p": 1.0
+    },
+    {
+      "target_dimension": 1,
+      "target_name": "behavior_dim_1",
+      "sign": -1,
+      "mean_neural_distance_improvement": -0.019027553498744965,
+      "median_neural_distance_improvement": -0.020578429102897644,
+      "fraction_trials_neural_distance_improved": 0.20905923344947736,
+      "mean_neural_direction_alignment": 0.03909362852573395,
+      "median_neural_direction_alignment": 0.026727808639407158,
+      "mean_behavior_distance_to_real_analogues": 0.1736256629228592,
+      "fraction_target_analogue_condition_differs": 0.7038327526132404,
+      "random_analogue_improvement_mean": 0.009852174669504166,
+      "random_analogue_improvement_95": [
+        0.00868085331749171,
+        0.010724944807589053
+      ],
+      "improvement_random_null_empirical_p": 1.0,
+      "random_analogue_alignment_mean": 0.13621526956558228,
+      "random_analogue_alignment_95": [
+        0.12764579765498638,
+        0.14285978078842163
+      ],
+      "alignment_random_null_empirical_p": 1.0
+    },
+    {
+      "target_dimension": 1,
+      "target_name": "behavior_dim_1",
+      "sign": 1,
+      "mean_neural_distance_improvement": -0.012481818906962872,
+      "median_neural_distance_improvement": -0.013917118310928345,
+      "fraction_trials_neural_distance_improved": 0.29094076655052264,
+      "mean_neural_direction_alignment": 0.08470115065574646,
+      "median_neural_direction_alignment": 0.08046659082174301,
+      "mean_behavior_distance_to_real_analogues": 0.17591626942157745,
+      "fraction_target_analogue_condition_differs": 0.7003484320557491,
+      "random_analogue_improvement_mean": 0.0029342258349061012,
+      "random_analogue_improvement_95": [
+        0.002083969075465575,
+        0.0037592373904772095
+      ],
+      "improvement_random_null_empirical_p": 1.0,
+      "random_analogue_alignment_mean": 0.09713711589574814,
+      "random_analogue_alignment_95": [
+        0.09042194932699203,
+        0.10328690521419048
+      ],
+      "alignment_random_null_empirical_p": 1.0
+    }
+  ]
+}

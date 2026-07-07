@@ -1,5 +1,7 @@
 _target_: lfads_torch.model.LFADS
 
+
+
 # --------- architecture --------- #
 encod_data_dim: 114
 encod_seq_len: 140

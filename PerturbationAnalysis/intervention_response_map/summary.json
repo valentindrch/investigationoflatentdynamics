@@ -1,0 +1,53 @@
+{
+  "metadata_status": "The current HDF5 files contain numeric condition membership and recorded 2D behavior, but no literal target-position or reach-label metadata.",
+  "movement_summary_status": "Relative paths and movement descriptors were inferred from each condition's recorded mean 2D velocity; they are not literal target positions.",
+  "n_conditions": 108,
+  "selected_response_regimes": 6,
+  "silhouette_scores": {
+    "2": 0.18890902400016785,
+    "3": 0.22279304265975952,
+    "4": 0.2581551969051361,
+    "5": 0.2549175024032593,
+    "6": 0.2833111882209778
+  },
+  "response_pca_explained_variance": [
+    0.2610589861869812,
+    0.1798628866672516
+  ],
+  "regime_names": {
+    "0": "Peak bin 10, mean effect 34.5",
+    "1": "Peak bin 10, mean effect 36.0",
+    "2": "Peak bin 10, mean effect 43.9",
+    "3": "Peak bin 10, mean effect 35.2",
+    "4": "Peak bin 15, mean effect 34.6",
+    "5": "Peak bin 15, mean effect 39.0"
+  },
+  "regime_sizes": {
+    "1": 10,
+    "2": 30,
+    "3": 19,
+    "4": 26,
+    "5": 10,
+    "6": 13
+  },
+  "recorded_velocity_trajectory_association_eta_squared": 0.33938291236792184,
+  "recorded_velocity_trajectory_association_permutation_p": 0.0001999600079984003,
+  "movement_descriptor_association_eta_squared": 0.2873663849774208,
+  "movement_descriptor_association_permutation_p": 0.0001999600079984003,
+  "clustering_caveat": "The response regimes are a descriptive poster summary. Their modest silhouette score does not establish discrete biological categories.",
+  "intervention_map": {
+    "mean_condition_effect_strength_range": [
+      30.964136123657227,
+      47.41770553588867
+    ],
+    "peak_intervention_bin_counts": {
+      "5": 0,
+      "10": 73,
+      "15": 35,
+      "20": 0,
+      "25": 0
+    },
+    "global_peak_intervention_bin": 10,
+    "definition": "Effect strength is the condition-level average five-bin propagated response across both decoded behavioral dimensions and both signed targeted interventions."
+  }
+}

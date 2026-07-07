@@ -1,0 +1,70 @@
+{
+  "split": "valid",
+  "n_trials": 574,
+  "n_time_bins": 45,
+  "n_neurons": 182,
+  "n_simulations": 100,
+  "observed": {
+    "global_mean": 0.07349236309528351,
+    "global_var": 0.08006469160318375,
+    "mean_neuron_fano": 1.01706063747406,
+    "median_neuron_fano": 1.0118149518966675
+  },
+  "lfads_rates": {
+    "global_mean": 0.07246473431587219,
+    "global_var": 0.011803480796515942,
+    "mean_neuron_fano": 0.055090636014938354,
+    "median_neuron_fano": 0.04344525933265686
+  },
+  "mc_global_mean": {
+    "mean": 0.07245260640978814,
+    "lower_95": 0.07222095411270857,
+    "upper_95": 0.07267423179000616
+  },
+  "mc_global_var": {
+    "mean": 0.08425416573882102,
+    "lower_95": 0.08393664620816707,
+    "upper_95": 0.0846455056220293
+  },
+  "mc_mean_neuron_fano": {
+    "mean": 1.0550914311408996,
+    "lower_95": 1.052454450726509,
+    "upper_95": 1.05740447640419
+  },
+  "time_profile_rmse_rate": 0.0016103601083159447,
+  "time_profile_rmse_mc_mean": 0.0016195566859096289,
+  "neuron_mean_rmse_rate": 0.003948745783418417,
+  "neuron_mean_rmse_mc_mean": 0.003953840117901564,
+  "neuron_corr_rmse_mc": {
+    "mean": 0.0094079708846005,
+    "lower_95": 0.009321705888494403,
+    "upper_95": 0.009478433885989816
+  },
+  "observed_pca_explained": [
+    0.038671161979436874,
+    0.028322411701083183,
+    0.02586163394153118
+  ],
+  "lfads_rate_pca_explained": [
+    0.22697345912456512,
+    0.10298913717269897,
+    0.09254588931798935
+  ],
+  "factor_pca_explained": [
+    0.09315267950296402,
+    0.08966945111751556,
+    0.07635674625635147
+  ],
+  "trajectory_rmse_rate": 0.25388941168785095,
+  "trajectory_corr_rate": 0.7427606325248741,
+  "trajectory_rmse_mc": {
+    "mean": 0.3600375121831894,
+    "lower_95": 0.3552799291908741,
+    "upper_95": 0.3631726041436195
+  },
+  "trajectory_corr_mc": {
+    "mean": 0.5354835324082066,
+    "lower_95": 0.5272240299485236,
+    "upper_95": 0.5469206164783089
+  }
+}

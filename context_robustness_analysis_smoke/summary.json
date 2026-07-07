@@ -1,0 +1,580 @@
+{
+  "definition": "Apply the same targeted generator-state intervention to every validation trial while preserving each trial's inferred generator inputs, then quantify propagated effects across trials and conditions.",
+  "dose_sd": 0.5,
+  "horizon_bins": 5,
+  "n_trials": 574,
+  "n_conditions": 108,
+  "condition_trial_count_range": [
+    4,
+    7
+  ],
+  "condition_inference_caveat": "Each condition contains only 4-7 validation trials; condition-level means and heterogeneity estimates should be interpreted descriptively.",
+  "direction_gradient_norm_retained": [
+    0.5981506705284119,
+    0.5054700970649719
+  ],
+  "results": [
+    {
+      "intervention_bin": 10,
+      "horizon_bin": 15,
+      "target_dimension": 0,
+      "target_name": "behavior_dim_0",
+      "sign": -1,
+      "horizon_effect": {
+        "mean": 48.7845458984375,
+        "median": 48.111114501953125,
+        "bootstrap_95": [
+          47.829687404632566,
+          49.92638607025147
+        ],
+        "trial_intended_fraction": 1.0,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 24.71409034729004,
+        "condition_mean_max": 86.92391967773438,
+        "condition_mean_std": 14.272358894348145,
+        "condition_eta_squared": 0.8643014084114005,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "post_effect": {
+        "mean": 30.250686645507812,
+        "median": 29.01721954345703,
+        "bootstrap_95": [
+          29.73079915046692,
+          30.87281150817871
+        ],
+        "trial_intended_fraction": 1.0,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 18.4440860748291,
+        "condition_mean_max": 50.98247146606445,
+        "condition_mean_std": 6.95749568939209,
+        "condition_eta_squared": 0.858753350767345,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "selectivity_median": 3.4963159561157227,
+      "selectivity_mean": 3.7671008110046387,
+      "manifold_fraction_mean": 0.9856147336983576,
+      "condition_manifold_mean_min": 0.7942857142857143,
+      "condition_manifold_mean_max": 1.0,
+      "post_rate_rmse_mean": 0.004591180011630058
+    },
+    {
+      "intervention_bin": 10,
+      "horizon_bin": 15,
+      "target_dimension": 0,
+      "target_name": "behavior_dim_0",
+      "sign": 1,
+      "horizon_effect": {
+        "mean": 48.20827102661133,
+        "median": 47.86962890625,
+        "bootstrap_95": [
+          46.889947509765626,
+          49.42148380279541
+        ],
+        "trial_intended_fraction": 1.0,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 24.24521827697754,
+        "condition_mean_max": 85.527587890625,
+        "condition_mean_std": 13.59277629852295,
+        "condition_eta_squared": 0.8477711746915427,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "post_effect": {
+        "mean": 29.723112106323242,
+        "median": 28.98708724975586,
+        "bootstrap_95": [
+          29.250177335739135,
+          30.338102865219117
+        ],
+        "trial_intended_fraction": 1.0,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 17.98660659790039,
+        "condition_mean_max": 49.50291442871094,
+        "condition_mean_std": 6.353145599365234,
+        "condition_eta_squared": 0.8285460208734028,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "selectivity_median": 3.7326784133911133,
+      "selectivity_mean": 4.048976898193359,
+      "manifold_fraction_mean": 0.9866102538576406,
+      "condition_manifold_mean_min": 0.7885714285714286,
+      "condition_manifold_mean_max": 1.0,
+      "post_rate_rmse_mean": 0.004596885293722153
+    },
+    {
+      "intervention_bin": 10,
+      "horizon_bin": 15,
+      "target_dimension": 1,
+      "target_name": "behavior_dim_1",
+      "sign": -1,
+      "horizon_effect": {
+        "mean": 59.165138244628906,
+        "median": 57.53564453125,
+        "bootstrap_95": [
+          57.88498706817627,
+          60.12375831604004
+        ],
+        "trial_intended_fraction": 1.0,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 33.798667907714844,
+        "condition_mean_max": 100.83673095703125,
+        "condition_mean_std": 14.060135841369629,
+        "condition_eta_squared": 0.7034601943750619,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "post_effect": {
+        "mean": 33.550716400146484,
+        "median": 33.23927307128906,
+        "bootstrap_95": [
+          33.09250049591064,
+          34.05689468383789
+        ],
+        "trial_intended_fraction": 1.0,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 21.986083984375,
+        "condition_mean_max": 44.146453857421875,
+        "condition_mean_std": 4.887718200683594,
+        "condition_eta_squared": 0.5559239438645841,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "selectivity_median": 2.51810884475708,
+      "selectivity_mean": 2.6832189559936523,
+      "manifold_fraction_mean": 0.9845694375311101,
+      "condition_manifold_mean_min": 0.8,
+      "condition_manifold_mean_max": 1.0,
+      "post_rate_rmse_mean": 0.006118577904999256
+    },
+    {
+      "intervention_bin": 10,
+      "horizon_bin": 15,
+      "target_dimension": 1,
+      "target_name": "behavior_dim_1",
+      "sign": 1,
+      "horizon_effect": {
+        "mean": 57.6608772277832,
+        "median": 57.80473327636719,
+        "bootstrap_95": [
+          56.28947410583496,
+          58.68616962432861
+        ],
+        "trial_intended_fraction": 1.0,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 34.291259765625,
+        "condition_mean_max": 89.38592529296875,
+        "condition_mean_std": 12.48469352722168,
+        "condition_eta_squared": 0.6449671125181905,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "post_effect": {
+        "mean": 32.581668853759766,
+        "median": 32.212928771972656,
+        "bootstrap_95": [
+          32.14517707824707,
+          33.123351669311525
+        ],
+        "trial_intended_fraction": 1.0,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 20.53194808959961,
+        "condition_mean_max": 42.94049072265625,
+        "condition_mean_std": 5.078803062438965,
+        "condition_eta_squared": 0.5941029504226473,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "selectivity_median": 2.4761970043182373,
+      "selectivity_mean": 2.6739282608032227,
+      "manifold_fraction_mean": 0.983026381284221,
+      "condition_manifold_mean_min": 0.8114285714285714,
+      "condition_manifold_mean_max": 1.0,
+      "post_rate_rmse_mean": 0.005811437964439392
+    },
+    {
+      "intervention_bin": 15,
+      "horizon_bin": 20,
+      "target_dimension": 0,
+      "target_name": "behavior_dim_0",
+      "sign": -1,
+      "horizon_effect": {
+        "mean": 54.0128059387207,
+        "median": 56.750152587890625,
+        "bootstrap_95": [
+          52.890851211547854,
+          55.880979728698726
+        ],
+        "trial_intended_fraction": 1.0,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 19.64571189880371,
+        "condition_mean_max": 97.14566040039062,
+        "condition_mean_std": 18.453765869140625,
+        "condition_eta_squared": 0.833275644897227,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "post_effect": {
+        "mean": 49.26380157470703,
+        "median": 48.66497039794922,
+        "bootstrap_95": [
+          48.63354730606079,
+          49.91528329849243
+        ],
+        "trial_intended_fraction": 1.0,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 30.717519760131836,
+        "condition_mean_max": 68.339111328125,
+        "condition_mean_std": 8.39712142944336,
+        "condition_eta_squared": 0.7810541957934081,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "selectivity_median": 3.477661609649658,
+      "selectivity_mean": 3.9152517318725586,
+      "manifold_fraction_mean": 0.984610917537747,
+      "condition_manifold_mean_min": 0.7733333333333333,
+      "condition_manifold_mean_max": 1.0,
+      "post_rate_rmse_mean": 0.006768409628421068
+    },
+    {
+      "intervention_bin": 15,
+      "horizon_bin": 20,
+      "target_dimension": 0,
+      "target_name": "behavior_dim_0",
+      "sign": 1,
+      "horizon_effect": {
+        "mean": 53.717857360839844,
+        "median": 57.912628173828125,
+        "bootstrap_95": [
+          51.96212043762207,
+          55.29790868759155
+        ],
+        "trial_intended_fraction": 1.0,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 15.89621639251709,
+        "condition_mean_max": 97.00520324707031,
+        "condition_mean_std": 20.56940460205078,
+        "condition_eta_squared": 0.8574646826798814,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "post_effect": {
+        "mean": 48.85942077636719,
+        "median": 48.29560089111328,
+        "bootstrap_95": [
+          48.130155849456784,
+          49.60000038146973
+        ],
+        "trial_intended_fraction": 1.0,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 30.388545989990234,
+        "condition_mean_max": 70.32828521728516,
+        "condition_mean_std": 7.875795364379883,
+        "condition_eta_squared": 0.7658349719767542,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "selectivity_median": 3.361429214477539,
+      "selectivity_mean": 3.810089111328125,
+      "manifold_fraction_mean": 0.9822880371660858,
+      "condition_manifold_mean_min": 0.7933333333333333,
+      "condition_manifold_mean_max": 1.0,
+      "post_rate_rmse_mean": 0.00676995562389493
+    },
+    {
+      "intervention_bin": 15,
+      "horizon_bin": 20,
+      "target_dimension": 1,
+      "target_name": "behavior_dim_1",
+      "sign": -1,
+      "horizon_effect": {
+        "mean": 47.33932113647461,
+        "median": 47.649269104003906,
+        "bootstrap_95": [
+          46.547385692596436,
+          48.7169264793396
+        ],
+        "trial_intended_fraction": 0.9947735191637631,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 9.673004150390625,
+        "condition_mean_max": 72.85347747802734,
+        "condition_mean_std": 12.002677917480469,
+        "condition_eta_squared": 0.5919407374473538,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "post_effect": {
+        "mean": 42.95930480957031,
+        "median": 42.78055191040039,
+        "bootstrap_95": [
+          42.326913356781006,
+          43.8661190032959
+        ],
+        "trial_intended_fraction": 1.0,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 27.879169464111328,
+        "condition_mean_max": 59.96603775024414,
+        "condition_mean_std": 8.645840644836426,
+        "condition_eta_squared": 0.7609761552866752,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "selectivity_median": 2.3671491146087646,
+      "selectivity_mean": 2.5670924186706543,
+      "manifold_fraction_mean": 0.980836236933798,
+      "condition_manifold_mean_min": 0.8,
+      "condition_manifold_mean_max": 1.0,
+      "post_rate_rmse_mean": 0.007440999615937471
+    },
+    {
+      "intervention_bin": 15,
+      "horizon_bin": 20,
+      "target_dimension": 1,
+      "target_name": "behavior_dim_1",
+      "sign": 1,
+      "horizon_effect": {
+        "mean": 45.80636215209961,
+        "median": 47.363853454589844,
+        "bootstrap_95": [
+          44.47723150253296,
+          47.23924388885498
+        ],
+        "trial_intended_fraction": 0.9912891986062717,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 12.975176811218262,
+        "condition_mean_max": 69.78861999511719,
+        "condition_mean_std": 12.047728538513184,
+        "condition_eta_squared": 0.5866853330586695,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "post_effect": {
+        "mean": 41.82369613647461,
+        "median": 41.80561447143555,
+        "bootstrap_95": [
+          41.13451862335205,
+          42.5234580039978
+        ],
+        "trial_intended_fraction": 1.0,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 27.398681640625,
+        "condition_mean_max": 59.5496711730957,
+        "condition_mean_std": 8.167817115783691,
+        "condition_eta_squared": 0.7410124491992472,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "selectivity_median": 2.3165359497070312,
+      "selectivity_mean": 2.4483931064605713,
+      "manifold_fraction_mean": 0.9839140534262485,
+      "condition_manifold_mean_min": 0.7866666666666666,
+      "condition_manifold_mean_max": 1.0,
+      "post_rate_rmse_mean": 0.007127563469111919
+    },
+    {
+      "intervention_bin": 20,
+      "horizon_bin": 25,
+      "target_dimension": 0,
+      "target_name": "behavior_dim_0",
+      "sign": -1,
+      "horizon_effect": {
+        "mean": 43.50545883178711,
+        "median": 43.90831756591797,
+        "bootstrap_95": [
+          42.474177074432376,
+          44.71231336593628
+        ],
+        "trial_intended_fraction": 0.9947735191637631,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 8.472920417785645,
+        "condition_mean_max": 71.07556915283203,
+        "condition_mean_std": 13.375858306884766,
+        "condition_eta_squared": 0.7889924119530771,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "post_effect": {
+        "mean": 52.406795501708984,
+        "median": 53.11598205566406,
+        "bootstrap_95": [
+          51.490361309051515,
+          53.18653411865235
+        ],
+        "trial_intended_fraction": 1.0,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 33.49305725097656,
+        "condition_mean_max": 72.96067810058594,
+        "condition_mean_std": 8.903387069702148,
+        "condition_eta_squared": 0.8018694636092721,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "selectivity_median": 4.424984455108643,
+      "selectivity_mean": 4.922641277313232,
+      "manifold_fraction_mean": 0.9899651567944251,
+      "condition_manifold_mean_min": 0.784,
+      "condition_manifold_mean_max": 1.0,
+      "post_rate_rmse_mean": 0.006200920324772596
+    },
+    {
+      "intervention_bin": 20,
+      "horizon_bin": 25,
+      "target_dimension": 0,
+      "target_name": "behavior_dim_0",
+      "sign": 1,
+      "horizon_effect": {
+        "mean": 45.54533004760742,
+        "median": 45.448951721191406,
+        "bootstrap_95": [
+          44.55704803466797,
+          46.441475296020506
+        ],
+        "trial_intended_fraction": 1.0,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 17.050413131713867,
+        "condition_mean_max": 71.4189682006836,
+        "condition_mean_std": 11.899137496948242,
+        "condition_eta_squared": 0.7460153125681008,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "post_effect": {
+        "mean": 52.5782585144043,
+        "median": 53.0025634765625,
+        "bootstrap_95": [
+          51.791938591003415,
+          53.29441509246826
+        ],
+        "trial_intended_fraction": 1.0,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 34.3928108215332,
+        "condition_mean_max": 73.24944305419922,
+        "condition_mean_std": 8.520498275756836,
+        "condition_eta_squared": 0.7940534649204708,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "selectivity_median": 4.505159378051758,
+      "selectivity_mean": 4.851084232330322,
+      "manifold_fraction_mean": 0.9882229965156795,
+      "condition_manifold_mean_min": 0.76,
+      "condition_manifold_mean_max": 1.0,
+      "post_rate_rmse_mean": 0.006209096871316433
+    },
+    {
+      "intervention_bin": 20,
+      "horizon_bin": 25,
+      "target_dimension": 1,
+      "target_name": "behavior_dim_1",
+      "sign": -1,
+      "horizon_effect": {
+        "mean": 28.201631546020508,
+        "median": 28.052167892456055,
+        "bootstrap_95": [
+          27.521306657791136,
+          29.11133189201355
+        ],
+        "trial_intended_fraction": 0.9930313588850174,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 2.3825087547302246,
+        "condition_mean_max": 45.526885986328125,
+        "condition_mean_std": 9.439018249511719,
+        "condition_eta_squared": 0.7554300536994489,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "post_effect": {
+        "mean": 32.47657012939453,
+        "median": 32.78057098388672,
+        "bootstrap_95": [
+          31.945145416259766,
+          32.93960762023926
+        ],
+        "trial_intended_fraction": 1.0,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 21.517927169799805,
+        "condition_mean_max": 42.40028381347656,
+        "condition_mean_std": 4.874246597290039,
+        "condition_eta_squared": 0.70017547575627,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "selectivity_median": 3.0810413360595703,
+      "selectivity_mean": 3.3329083919525146,
+      "manifold_fraction_mean": 0.9910801393728222,
+      "condition_manifold_mean_min": 0.792,
+      "condition_manifold_mean_max": 1.0,
+      "post_rate_rmse_mean": 0.004371339920908213
+    },
+    {
+      "intervention_bin": 20,
+      "horizon_bin": 25,
+      "target_dimension": 1,
+      "target_name": "behavior_dim_1",
+      "sign": 1,
+      "horizon_effect": {
+        "mean": 28.475955963134766,
+        "median": 28.229724884033203,
+        "bootstrap_95": [
+          27.548990964889526,
+          29.4876501083374
+        ],
+        "trial_intended_fraction": 0.9878048780487805,
+        "condition_mean_intended_fraction": 0.9814814814814815,
+        "condition_mean_min": -1.877478837966919,
+        "condition_mean_max": 46.35285949707031,
+        "condition_mean_std": 9.782552719116211,
+        "condition_eta_squared": 0.7432853222464366,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "post_effect": {
+        "mean": 31.865156173706055,
+        "median": 31.87548065185547,
+        "bootstrap_95": [
+          31.41486825942993,
+          32.41266927719116
+        ],
+        "trial_intended_fraction": 1.0,
+        "condition_mean_intended_fraction": 1.0,
+        "condition_mean_min": 20.16374397277832,
+        "condition_mean_max": 41.69168472290039,
+        "condition_mean_std": 5.000048637390137,
+        "condition_eta_squared": 0.6837204461881873,
+        "condition_eta_permutation_p": 0.0196078431372549
+      },
+      "selectivity_median": 2.9286880493164062,
+      "selectivity_mean": 3.1423141956329346,
+      "manifold_fraction_mean": 0.9908013937282231,
+      "condition_manifold_mean_min": 0.792,
+      "condition_manifold_mean_max": 1.0,
+      "post_rate_rmse_mean": 0.004346723668277264
+    }
+  ],
+  "condition_peak_time_summary": [
+    {
+      "target_dimension": 0,
+      "sign": -1,
+      "modal_peak_intervention_bin": 15,
+      "modal_peak_condition_fraction": 0.4537037037037037,
+      "peak_bin_condition_counts": {
+        "10": 44,
+        "15": 49,
+        "20": 15
+      }
+    },
+    {
+      "target_dimension": 0,
+      "sign": 1,
+      "modal_peak_intervention_bin": 10,
+      "modal_peak_condition_fraction": 0.4444444444444444,
+      "peak_bin_condition_counts": {
+        "10": 48,
+        "15": 46,
+        "20": 14
+      }
+    },
+    {
+      "target_dimension": 1,
+      "sign": -1,
+      "modal_peak_intervention_bin": 10,
+      "modal_peak_condition_fraction": 0.7407407407407407,
+      "peak_bin_condition_counts": {
+        "10": 80,
+        "15": 28,
+        "20": 0
+      }
+    },
+    {
+      "target_dimension": 1,
+      "sign": 1,
+      "modal_peak_intervention_bin": 10,
+      "modal_peak_condition_fraction": 0.6574074074074074,
+      "peak_bin_condition_counts": {
+        "10": 71,
+        "15": 36,
+        "20": 1
+      }
+    }
+  ]
+}
